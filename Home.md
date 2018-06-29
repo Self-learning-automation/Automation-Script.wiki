@@ -1,4 +1,3 @@
-Welcome to the Automation-Script wiki!
 Scenario 1: 
 Sign in  a exist account successfully .
 1.	Go to http://automationpractice.com/index.php page.
@@ -103,4 +102,5 @@ View product details.
 11.	Write some comments then Send
 12.	Verify that the success message is displayed
 13.	Selecting OK button will dismiss the message to product page correctly.
+
 
